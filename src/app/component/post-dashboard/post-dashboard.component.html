@@ -1,0 +1,22 @@
+
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-8 offset-md-2">
+            <app-post-form
+            [getEdit]="editObj"
+          (emitAddPost)="getAddPost($event)"
+          (emitUpdatePost)="onUpdatef($event)"
+            ></app-post-form>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <app-post-card 
+            (emitEditPost)="getEditPost($event)"
+            (emitRemovePost)="getRemovePost($event)"
+            [getpost]="PostArr"></app-post-card>
+        </div>
+    </div>
+</div>
